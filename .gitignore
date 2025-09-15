@@ -1,2 +1,4 @@
 .env
 src/firebase/adminServiceKey.json
+/node_modules/.bin
+/node_modules
